@@ -1,0 +1,1 @@
+"""Bibliothèque principale pour l'organisation de photos"""

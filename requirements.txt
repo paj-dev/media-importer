@@ -1,0 +1,17 @@
+# Core dependencies
+python-dateutil>=2.8.2
+pathlib>=1.0.1
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+pytest-mock>=3.11.1
+
+# Development
+black>=23.7.0
+flake8>=6.1.0
+mypy>=1.5.0
+
+# Optional: EXIF data support
+Pillow>=10.0.0
+piexif>=1.1.3
